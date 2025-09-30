@@ -1,0 +1,16 @@
+# Core data manipulation and numerical operations
+pandas
+numpy
+
+# Database connection and object-relational mapping
+SQLAlchemy
+
+# --- Database Drivers (you only need the one you are using) ---
+pyodbc             # For connecting to Microsoft SQL Server
+
+# Web Scraping (for future data extraction)
+requests
+beautifulsoup4
+
+# Data Mining and Machine Learning
+scikit-learn
